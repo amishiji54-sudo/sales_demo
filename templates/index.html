@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask Project</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            Flask Project
+        </div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/login" class="login-btn">Login</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <h1>Welcome to My Flask Application</h1>
+
+        <p style="margin-top:15px;">
+            This is the home page of a Flask project with
+            SQLite database integration and user login.
+        </p>
+
+        <div class="image-container">
+
+            <!-- Replace with your own image -->
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200"
+                 alt="Technology Image">
+
+        </div>
+
+    </div>
+
+</body>
+</html>
